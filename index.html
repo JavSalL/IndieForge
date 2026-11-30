@@ -190,6 +190,9 @@ tr.sell td b{display:block;font-size:1.25rem}
 .vrow video{width:100%;height:auto;background:#0d1216;display:block}
 .vrow h3{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:16px}
 .vrow p{max-width:52ch;color:var(--dim)}
+.row .thumb{display:block;width:100%;max-width:460px;aspect-ratio:16/9;object-fit:cover;margin:0 0 14px;background:#d8d1bd}
+.ui-prev{width:100%;max-width:520px;aspect-ratio:16/9;object-fit:cover;display:block;background:#0a0e11}
+.ui-prev[hidden]{display:none}
 /* Plugin */
 .plugin{padding:var(--sec) 0;background:var(--night)}
 .plugin-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 64px;align-items:end;margin-bottom:56px}
@@ -440,9 +443,9 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
 
     <div class="ledger">
       <ul class="rows" id="rows">
-        <li class="row" data-cat="3d" data-eng="Unity Unreal Godot" data-price="85">
+        <li data-img="img/pack-cyberpunk.jpg" class="row" data-cat="3d" data-eng="Unity Unreal Godot" data-price="85">
           <input type="checkbox" id="p1" checked><label for="p1"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#161e24" stroke-width="2.5"/></svg></span>
-          <span><span class="name">Cyberpunk Modular Alley &amp; Neon Props</span><span class="meta" style="display:block">Modelos 3D · Unity, Unreal, Godot · 420 MB</span><span class="spec" style="display:block">84 mallas modulares FBX/GLTF, texturas PBR 4K, anuncios animados y colisiones listas para armar niveles urbanos.</span></span>
+          <span><img class="thumb" src="img/pack-cyberpunk.jpg" width="960" height="536" loading="lazy" alt="Callejón cyberpunk modular con letreros de neón rosas y turquesa, cortinas metálicas y charcos en el piso."><span class="name">Cyberpunk Modular Alley &amp; Neon Props</span><span class="meta" style="display:block">Modelos 3D · Unity, Unreal, Godot · 420 MB</span><span class="spec" style="display:block">84 mallas modulares FBX/GLTF, texturas PBR 4K, anuncios animados y colisiones listas para armar niveles urbanos.</span></span>
           <span class="price num">$85</span></label>
         </li>
         <li class="row" data-cat="audio" data-eng="Unity Unreal Godot" data-price="60">
@@ -450,24 +453,24 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
           <span><span class="name">Adaptive Dark Synthwave &amp; Boss OST Pack</span><span class="meta" style="display:block">Música y SFX · Unity, Unreal, Godot · 310 MB</span><span class="spec" style="display:block">22 pistas en bucle con stems separados para exploración, tensión y combate, más 180 efectos sci-fi en WAV de 24 bits.</span></span>
           <span class="price num">$60</span></label>
         </li>
-        <li class="row" data-cat="vfx" data-eng="Unity Unreal Godot" data-price="55">
+        <li data-img="img/pack-celshader.jpg" class="row" data-cat="vfx" data-eng="Unity Unreal Godot" data-price="55">
           <input type="checkbox" id="p3"><label for="p3"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#161e24" stroke-width="2.5"/></svg></span>
-          <span><span class="name">Stylized Cel-Shader &amp; Anime VFX Suite</span><span class="meta" style="display:block">Shaders y VFX · Unity, Unreal, Godot · 95 MB</span><span class="spec" style="display:block">Iluminación toon, contornos dinámicos, agua estilizada y 45 sistemas de partículas optimizados.</span></span>
+          <span><img class="thumb" src="img/pack-celshader.jpg" width="960" height="536" loading="lazy" alt="Escena con sombreado estilo anime: río brillante con remolino de partículas, árboles turquesa y morados y ruinas con runas."><span class="name">Stylized Cel-Shader &amp; Anime VFX Suite</span><span class="meta" style="display:block">Shaders y VFX · Unity, Unreal, Godot · 95 MB</span><span class="spec" style="display:block">Iluminación toon, contornos dinámicos, agua estilizada y 45 sistemas de partículas optimizados.</span></span>
           <span class="price num">$55</span></label>
         </li>
-        <li class="row" data-cat="3d" data-eng="Unity Unreal Godot" data-price="70">
+        <li data-img="img/pack-dungeon.jpg" class="row" data-cat="3d" data-eng="Unity Unreal Godot" data-price="70">
           <input type="checkbox" id="p4"><label for="p4"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#161e24" stroke-width="2.5"/></svg></span>
-          <span><span class="name">Low-Poly Fantasy Dungeon &amp; Weapons Kit</span><span class="meta" style="display:block">Modelos 3D · Unity, Unreal, Godot · 140 MB</span><span class="spec" style="display:block">Más de 210 piezas de calabozo, cofres, yunques y trampas animadas, y 60 armas cuerpo a cuerpo en un solo atlas.</span></span>
+          <span><img class="thumb" src="img/pack-dungeon.jpg" width="960" height="536" loading="lazy" alt="Piezas low-poly de calabozo: muros, arcos, cofres, yunque con fragua, trampas de picos, antorchas y armeros."><span class="name">Low-Poly Fantasy Dungeon &amp; Weapons Kit</span><span class="meta" style="display:block">Modelos 3D · Unity, Unreal, Godot · 140 MB</span><span class="spec" style="display:block">Más de 210 piezas de calabozo, cofres, yunques y trampas animadas, y 60 armas cuerpo a cuerpo en un solo atlas.</span></span>
           <span class="price num">$70</span></label>
         </li>
-        <li class="row" data-cat="code" data-eng="Unity Godot" data-price="90">
+        <li data-img="img/pack-rpg.jpg" class="row" data-cat="code" data-eng="Unity Godot" data-price="90">
           <input type="checkbox" id="p5" checked><label for="p5"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#161e24" stroke-width="2.5"/></svg></span>
-          <span><span class="name">Complete RPG Inventory, Dialogue &amp; Save System</span><span class="meta" style="display:block">Código y sistemas · Unity, Godot · 28 MB</span><span class="spec" style="display:block">Inventario por cuadrícula, árbol de diálogos en JSON y guardado cifrado, listo para producción.</span></span>
+          <span><img class="thumb" src="img/pack-rpg.jpg" width="960" height="536" loading="lazy" alt="Editor con un inventario por cuadrícula con espada y pociones, junto a un árbol de diálogos con nodos conectados."><span class="name">Complete RPG Inventory, Dialogue &amp; Save System</span><span class="meta" style="display:block">Código y sistemas · Unity, Godot · 28 MB</span><span class="spec" style="display:block">Inventario por cuadrícula, árbol de diálogos en JSON y guardado cifrado, listo para producción.</span></span>
           <span class="price num">$90</span></label>
         </li>
-        <li class="row" data-cat="2d" data-eng="Unity Godot" data-price="50">
+        <li data-img="img/pack-metroidvania.jpg" class="row" data-cat="2d" data-eng="Unity Godot" data-price="50">
           <input type="checkbox" id="p6"><label for="p6"><span class="box"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5l4 4 8-9" fill="none" stroke="#161e24" stroke-width="2.5"/></svg></span>
-          <span><span class="name">Pixel Art Metroidvania Biome &amp; Boss Sprites</span><span class="meta" style="display:block">Arte 2D y UI · Unity, Godot · 42 MB</span><span class="spec" style="display:block">Tilesets animados de 32 × 32, fondos parallax de 5 capas y 14 enemigos con hojas de sprites completas.</span></span>
+          <span><img class="thumb" src="img/pack-metroidvania.jpg" width="960" height="536" loading="lazy" alt="Escena en pixel art de una cueva con musgo y cristales, donde un caballero enfrenta a un gólem de piedra."><span class="name">Pixel Art Metroidvania Biome &amp; Boss Sprites</span><span class="meta" style="display:block">Arte 2D y UI · Unity, Godot · 42 MB</span><span class="spec" style="display:block">Tilesets animados de 32 × 32, fondos parallax de 5 capas y 14 enemigos con hojas de sprites completas.</span></span>
           <span class="price num">$50</span></label>
         </li>
         <li class="row" data-cat="audio" data-eng="Unity Unreal Godot" data-price="75">
@@ -533,7 +536,8 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
         </div>
         <div class="ui-main">
           <div>
-            <h3 id="uiName">Cyberpunk Modular Alley &amp; Neon Props</h3>
+            <img class="ui-prev" id="uiPrev" src="img/pack-cyberpunk.jpg" alt="Vista previa del paquete seleccionado" width="960" height="536">
+            <h3 id="uiName" style="margin-top:16px">Cyberpunk Modular Alley &amp; Neon Props</h3>
             <p class="desc" id="uiDesc">84 mallas modulares FBX/GLTF, texturas PBR 4K, anuncios animados y colisiones listas para armar niveles urbanos.</p>
           </div>
           <div class="ui-path">Destino <code id="uiPath">Assets/IndieForge/Imported/cyberpunk_modular_alley_neon_props/</code></div>
@@ -822,6 +826,7 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
   function loadPack(r) {
     $('#uiName').textContent = $('.name', r).textContent;
     $('#uiDesc').textContent = $('.spec', r).textContent;
+    const pv = $('#uiPrev'); if (r.dataset.img) { pv.src = r.dataset.img; pv.hidden = false; } else pv.hidden = true;
     packEng = r.dataset.eng;
     setPath();
   }
