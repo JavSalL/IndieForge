@@ -3,8 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IndieForge · Catálogo v1</title>
-<meta name="description" content="Modelos 3D, música, SFX, shaders y código para Unity, Unreal y Godot por una cuota mensual. Catálogo y demostración v1 de IndieForge.">
+<title>IndieForge · Catálogo y demostración</title>
+<meta name="description" content="Modelos 3D, música, SFX, shaders y código para Unity, Unreal y Godot por una cuota mensual. Catálogo interactivo y demostración del plugin IndieForge Bridge.">
+<meta property="og:title" content="IndieForge · Todos tus assets, una cuota">
+<meta property="og:description" content="9 paquetes que cuestan $670 USD en tiendas, desde $24.99 USD al mes con licencia comercial. Arma tu ticket y prueba la demo.">
+<meta property="og:image" content="https://javsall.github.io/IndieForge/img/og-indieforge.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="alternate icon" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -136,6 +141,55 @@ p{margin:0 0 1em}
 .total .note{font-size:.875rem;color:var(--dim);margin:20px 0 0}
 .total .btn{width:100%;margin-top:4px}
 
+
+/* Licencia y tarjetas de planes */
+tr.sell td,tr.sell th{font-size:1rem}
+tr.sell td b{display:block;font-size:1.25rem}
+.pcards{display:none}
+.pc{background:#f7f4ec;padding:24px 20px;margin-bottom:8px}
+.pc.hlc{background:var(--gold)}
+.pc .tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:.8125rem;font-weight:700;padding:4px 10px;margin:0 0 12px}
+.pc h3{display:flex;justify-content:space-between;gap:12px;font-size:1.375rem}
+.pc h3 span{font-size:1.75rem;font-variation-settings:"wdth" 75}
+.pc .pu{font-size:.875rem;color:var(--dim-ink);margin:4px 0 14px}
+.pc.hlc .pu{color:#3a3313}
+.pc .sellq{background:#fff;padding:12px 14px;font-size:.9375rem;line-height:1.45}
+.pc ul{margin:0 0 18px;padding-left:1.1em;font-size:.9375rem}
+.pc .btn{width:100%}
+.total .link.dl{display:block;margin-top:14px;font-size:.9375rem}
+
+/* Recomendador */
+.pick{background:var(--night);padding:var(--sec) 0}
+.pick-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 64px;align-items:start}
+.pick h2{margin-bottom:28px}
+.quiz{display:grid;gap:20px}
+.quiz fieldset{border:0;margin:0;padding:0}
+.quiz legend{font-weight:700;margin-bottom:10px;font-size:1.0625rem}
+.quiz label{display:flex;align-items:center;gap:12px;min-height:48px;padding:0 16px;background:var(--slate);margin-bottom:4px;cursor:pointer;transition:background-color .15s}
+.quiz label:hover{background:#34454f}
+.quiz input{accent-color:var(--gold);width:20px;height:20px;flex:none}
+.quiz label:has(input:checked){background:var(--cream);color:var(--night)}
+.result{background:var(--gold);color:var(--night);padding:28px}
+.result .rk{font-size:.875rem;font-weight:700;margin:0;text-transform:uppercase;letter-spacing:.06em}
+.result .rn{font-size:clamp(2rem,3.4vw,3rem);font-weight:800;line-height:1;margin:6px 0;font-variation-settings:"wdth" 75}
+.result .rp{font-weight:700;font-size:1.25rem;margin-bottom:12px}
+.result .btn{background:var(--night);color:var(--cream)}
+
+/* Cambios por la encuesta */
+.heard{background:var(--paper);color:var(--ink);padding:var(--sec) 0}
+.heard-head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px 64px;align-items:end;margin-bottom:48px}
+.heard-head p{margin:0;max-width:44ch}
+.stats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.stats li{background:#f7f4ec;padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.stats b{font-size:clamp(2.75rem,4.4vw,4rem);font-weight:800;line-height:1;font-variation-settings:"wdth" 75}
+.stats b small{font-size:.45em}
+.stats span{font-size:var(--t-small);color:var(--dim-ink)}
+.stats em{font-style:normal;font-weight:700;border-top:3px solid var(--gold);padding-top:12px;margin-top:auto}
+
+.vrow{display:grid;grid-template-columns:360px minmax(0,1fr);gap:32px 56px;align-items:center;margin-top:72px}
+.vrow video{width:100%;height:auto;background:#0d1216;display:block}
+.vrow h3{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:16px}
+.vrow p{max-width:52ch;color:var(--dim)}
 /* Plugin */
 .plugin{padding:var(--sec) 0;background:var(--night)}
 .plugin-head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px 64px;align-items:end;margin-bottom:56px}
@@ -274,6 +328,9 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
   .ui-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
   .ui-tabs button{text-align:center;padding:0 8px;font-size:14px}
   .foot{grid-template-columns:1fr 1fr}
+  .pick-grid,.heard-head,.vrow{grid-template-columns:1fr}
+  .vrow video{max-width:360px}
+  .stats{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
   .hero h1{font-size:clamp(2.5rem,13vw,4.5rem)}
@@ -301,6 +358,10 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
   .ui-main{padding:20px}
   .foot{grid-template-columns:1fr}
   .wordmark{font-size:23vw;margin-bottom:40px}
+  .table-scroll{display:none}
+  .pcards{display:block}
+  .stats{grid-template-columns:1fr}
+  .result{padding:22px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -321,6 +382,7 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
       <a href="#catalogo">Catálogo</a>
       <a href="#plugin">Plugin</a>
       <a href="#planes">Planes</a>
+      <a href="#elige">¿Qué plan?</a>
       <a href="#creadores">Creadores</a>
     </nav>
     <a class="btn" href="#jam">Jam Pass<span class="long">&nbsp;gratis</span></a>
@@ -354,7 +416,7 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
   <div class="wrap">
     <div class="ticket-head">
       <h2 id="cat-h" class="rv">Arma tu prototipo y mira el ticket</h2>
-      <p class="rv" style="--i:1">Estos son los nueve paquetes de la versión 1 del catálogo, con el precio que tendrían comprados uno por uno en una tienda. Marca los que necesita tu juego: el ticket suma lo que pagarías por separado y lo compara con tu suscripción.</p>
+      <p class="rv" style="--i:1">Estos son los nueve paquetes de muestra del catálogo, con el precio que tendrían comprados uno por uno en una tienda. Marca los que necesita tu juego: el ticket suma lo que pagarías por separado y lo compara con tu suscripción.</p>
     </div>
 
     <div class="filters rv" style="--i:2" role="group" aria-label="Filtros del catálogo">
@@ -439,7 +501,8 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
           <button type="button" data-p="79.99" data-n="Studio" aria-pressed="false">Studio</button>
         </div>
         <a class="btn" href="#planes">Ver los planes</a>
-        <a class="link" href="catalogo-v2.pdf" download>Descargar catálogo v2 (PDF)</a>
+        <a class="link dl" href="catalogo-indieforge.pdf" download>Descargar catálogo (PDF, 16 páginas)</a>
+        <a class="link dl" id="shareWa" href="https://wa.me/?text=Mira%20IndieForge%3A%20assets%20para%20Unity%2C%20Unreal%20y%20Godot%20por%20una%20cuota%20mensual%20https%3A%2F%2Fjavsall.github.io%2FIndieForge%2F" target="_blank" rel="noopener">Compartir por WhatsApp</a>
         <p class="note">Precios de tienda de referencia, en USD, tomados de paquetes equivalentes en tiendas tradicionales.</p>
       </aside>
     </div>
@@ -485,6 +548,16 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
       </div>
     </div>
   </div>
+  <div class="wrap vrow">
+    <video class="rv" controls preload="none" playsinline poster="img/demo-poster.png" width="360" height="640">
+      <source src="img/demo-indieforge.mp4" type="video/mp4">
+    </video>
+    <div class="rv" style="--i:1">
+      <h3>¿Sin tiempo para probarlo? Míralo en 36 segundos</h3>
+      <p>El video recorre el ticket, la importación en Godot y Unreal, el certificado de licencia, los planes y el recomendador, con música original. Es el mismo recorrido que publicamos en Instagram y Facebook.</p>
+      <a class="link" href="img/demo-indieforge.mp4" download>Descargar el video (MP4)</a>
+    </div>
+  </div>
 </section>
 
 <section class="plans" id="planes" aria-labelledby="plan-h">
@@ -493,8 +566,7 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
       <h2 id="plan-h" class="rv">Cuatro planes, un catálogo</h2>
       <p class="rv" style="--i:1">Todos abren el catálogo completo y los plugins de los tres motores. Lo que cambia es para qué puedes usar lo que importas y cuántas personas lo usan.</p>
     </div>
-    <p class="after swipe"  style="display:none;margin:0 0 16px">Desliza la tabla hacia la izquierda para comparar los cuatro planes.</p>
-    <div class="table-scroll rv" style="--i:2" tabindex="0" aria-label="Tabla comparativa de planes">
+        <div class="table-scroll rv" style="--i:2" tabindex="0" aria-label="Tabla comparativa de planes">
       <table>
         <caption class="sr">Comparación de los planes de IndieForge</caption>
         <thead>
@@ -507,6 +579,7 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
           </tr>
         </thead>
         <tbody>
+          <tr class="sell"><th scope="row">¿Puedo vender mi juego?</th><td><b>No.</b> Puedes publicarlo gratis en itch.io</td><td><b>No.</b> Es para clases, portafolio y prototipos</td><td class="hl"><b>Sí.</b> En Steam, consolas y móvil</td><td><b>Sí.</b> Todos los juegos del estudio</td></tr>
           <tr><th scope="row">Para quién</th><td>Participantes de game jams aliadas</td><td>Estudiantes y autodidactas</td><td class="hl">Desarrolladores independientes y freelancers que publican</td><td>Microestudios de 2 a 10 personas e instituciones</td></tr>
           <tr><th scope="row">Catálogo y plugins</th><td>Completo durante la jam</td><td>Descargas ilimitadas</td><td class="hl">Descargas ilimitadas</td><td>Descargas ilimitadas</td></tr>
           <tr><th scope="row">Uso permitido</th><td>Prototipo de la jam, publicable en itch.io</td><td>Clases, portafolio y prototipos no comerciales</td><td class="hl">Juegos comerciales en Steam, consolas y móvil</td><td>Juegos comerciales del estudio</td></tr>
@@ -526,7 +599,61 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
         </tfoot>
       </table>
     </div>
+
+    <div class="pcards" aria-label="Planes en tarjetas">
+      <article class="pc"><h3>Jam Pass <span class="num">$0</span></h3><p class="pu">7 días, en game jams aliadas</p><p class="sellq"><b>¿Vender el juego?</b> No. Puedes publicar el prototipo gratis en itch.io.</p><ul><li>Catálogo completo y plugins durante la jam</li><li>Sin tarjeta de crédito</li><li>1 persona</li></ul><a class="btn dark" href="#jam">Pedir código</a></article>
+      <article class="pc"><h3>Educativo <span class="num">$9.99</span></h3><p class="pu">USD al mes</p><p class="sellq"><b>¿Vender el juego?</b> No. Clases, portafolio y prototipos. Cambias a Indie cuando quieras vender.</p><ul><li>Descargas ilimitadas</li><li>Plugins de Unity, Unreal y Godot</li><li>Soporte estándar</li></ul><a class="btn dark" href="mailto:?subject=IndieForge%3A%20plan%20Educativo%20(%249.99%2Fmes)">Elegir Educativo</a></article>
+      <article class="pc hlc"><p class="tag">Recomendado para publicar</p><h3>Indie Comercial <span class="num">$24.99</span></h3><p class="pu">USD al mes · $239.90 al año (20 % menos)</p><p class="sellq"><b>¿Vender el juego?</b> Sí. En Steam, consolas y móvil. La licencia es perpetua para cada juego que publiques mientras estés suscrito.</p><ul><li>Descargas ilimitadas</li><li>Certificado de licencia automático por paquete</li><li>1 persona</li></ul><a class="btn dark" href="mailto:?subject=IndieForge%3A%20plan%20Indie%20Comercial%20(%2424.99%2Fmes)">Elegir Indie</a></article>
+      <article class="pc"><h3>Studio <span class="num">$79.99</span></h3><p class="pu">USD al mes</p><p class="sellq"><b>¿Vender el juego?</b> Sí. Todos los juegos del estudio, con licencia perpetua y multiusuario.</p><ul><li>5 asientos y repositorios compartidos</li><li>Soporte prioritario</li><li>Factura a empresa o universidad</li></ul><a class="btn dark" href="mailto:?subject=IndieForge%3A%20plan%20Studio%20(%2479.99%2Fmes)">Hablar de Studio</a></article>
+    </div>
     <p class="after rv" style="--i:3">El plan Studio también existe como licencia institucional para universidades. Los precios están en dólares estadounidenses.</p>
+  </div>
+</section>
+
+
+<section class="pick" id="elige" aria-labelledby="pick-h">
+  <div class="wrap pick-grid">
+    <div>
+      <h2 id="pick-h" class="rv">¿Qué plan te conviene?</h2>
+      <p class="statement rv" style="--i:1">Tres preguntas y te decimos qué plan elegir y qué puedes hacer con los recursos que importes.</p>
+    </div>
+    <form class="quiz rv" style="--i:2" id="quiz" onsubmit="return false">
+      <fieldset><legend>1. ¿Vas a vender el juego o cobrar por él?</legend>
+        <label><input type="radio" name="sell" value="yes" checked> Sí, en Steam, consolas o móvil</label>
+        <label><input type="radio" name="sell" value="no"> No, es para clase, portafolio o práctica</label>
+        <label><input type="radio" name="sell" value="jam"> Es para una game jam</label>
+      </fieldset>
+      <fieldset><legend>2. ¿Cuántas personas usarán los recursos?</legend>
+        <label><input type="radio" name="team" value="1" checked> Solo yo</label>
+        <label><input type="radio" name="team" value="2"> De 2 a 10 personas</label>
+      </fieldset>
+      <fieldset><legend>3. ¿Prefieres pagar al mes o al año?</legend>
+        <label><input type="radio" name="bill" value="m" checked> Al mes</label>
+        <label><input type="radio" name="bill" value="y"> Al año (20 % menos en Indie)</label>
+      </fieldset>
+      <div class="result" aria-live="polite">
+        <p class="rk">Tu plan</p>
+        <p class="rn" id="rName">Indie Comercial</p>
+        <p class="rp num" id="rPrice">$24.99 USD al mes</p>
+        <p id="rWhy">Puedes vender tu juego en Steam, consolas y móvil. Cada juego que publiques mientras estés suscrito conserva su licencia aunque después canceles.</p>
+        <a class="btn" id="rBtn" href="#planes">Ver el plan en la tabla</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="heard" id="cambios" aria-labelledby="heard-h">
+  <div class="wrap">
+    <div class="heard-head">
+      <h2 id="heard-h" class="rv">Lo que cambiamos con tu opinión</h2>
+      <p class="rv" style="--i:1">Antes de esta versión, 18 personas revisaron el catálogo y contestaron una encuesta de 7 preguntas. Estos son los números y lo que hicimos con ellos.</p>
+    </div>
+    <ul class="stats">
+      <li class="rv" style="--i:1"><b class="num">4.1<small>/5</small></b><span>Facilidad para encontrar el plan y su precio.</span><em>Mantuvimos la tabla y el ticket, y agregamos el recomendador de plan.</em></li>
+      <li class="rv" style="--i:2"><b class="num">50 %</b><span>No tenía del todo clara la licencia de cada plan.</span><em>Cada plan ahora responde primero: «¿Puedo vender mi juego?».</em></li>
+      <li class="rv" style="--i:3"><b class="num">22 %</b><span>Vio el catálogo en el celular.</span><em>En el teléfono los planes ya no son una tabla que se desliza: son tarjetas.</em></li>
+      <li class="rv" style="--i:4"><b class="num">8.6<small>/10</small></b><span>Probabilidad de recomendar IndieForge.</span><em>Agregamos un botón para compartir el catálogo por WhatsApp.</em></li>
+    </ul>
   </div>
 </section>
 
@@ -619,11 +746,11 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
       <div>
         <h3>Equipo</h3>
         <p>Emmanuel Deraz Labrador, 2208862<br>Javier Isaac Salazar Leal, 2208260</p>
-        <p class="dim">Catálogo y demostración digital, versión 1. Los paquetes y precios provienen de la propuesta de negocio de IndieForge.</p>
+        <p class="dim">Catálogo y demostración digital, versión final (noviembre de 2026). Los paquetes y precios provienen de la propuesta de negocio de IndieForge.</p>
       </div>
       <div>
         <h3>Curso</h3>
-        <p>Emprendimiento de Negocios de Software, Meta 5.1<br>Facultad de Ciencias Químicas e Ingeniería<br>Universidad Autónoma de Baja California<br>Noviembre de 2026</p>
+        <p>Emprendimiento de Negocios de Software<br>Facultad de Ciencias Químicas e Ingeniería<br>Universidad Autónoma de Baja California<br>Noviembre de 2026</p>
       </div>
       <div>
         <h3>Imágenes</h3>
@@ -727,6 +854,26 @@ footer{background:var(--night);padding:clamp(64px,8vw,120px) 0 40px}
   });
 
   total(); filter();
+  /* Recomendador de plan */
+  const PL = {
+    jam:{n:'Jam Pass',m:'$0 durante 7 días',w:'Usas todo el catálogo durante tu game jam, sin tarjeta. Puedes publicar el prototipo gratis en itch.io; para venderlo después, pasas a Indie Comercial sin perder lo importado.',h:'#jam',b:'Pedir el código de mi jam'},
+    edu:{n:'Educativo',m:'$9.99 USD al mes',w:'Descargas ilimitadas para clases, portafolio y prototipos. No permite vender el juego; cuando quieras hacerlo, cambias a Indie Comercial y la licencia cubre el juego desde ese momento.',h:'#planes',b:'Ver el plan en la tabla'},
+    ind:{n:'Indie Comercial',m:'$24.99 USD al mes',y:'$239.90 USD al año',w:'Puedes vender tu juego en Steam, consolas y móvil. Cada juego que publiques mientras estés suscrito conserva su licencia aunque después canceles.',h:'#planes',b:'Ver el plan en la tabla'},
+    stu:{n:'Studio',m:'$79.99 USD al mes',w:'Cinco asientos, repositorios compartidos y licencia perpetua y multiusuario para los juegos del estudio, con factura a nombre de la empresa o universidad.',h:'#planes',b:'Ver el plan en la tabla'}
+  };
+  function pick() {
+    const f = new FormData($('#quiz'));
+    const sell = f.get('sell'), team = f.get('team'), bill = f.get('bill');
+    let k = sell === 'jam' ? 'jam' : team === '2' ? 'stu' : sell === 'no' ? 'edu' : 'ind';
+    const p = PL[k];
+    $('#rName').textContent = p.n;
+    $('#rPrice').textContent = (bill === 'y' && p.y) ? p.y + ' (20 % menos)' : p.m;
+    $('#rWhy').textContent = p.w;
+    $('#rBtn').textContent = p.b; $('#rBtn').href = p.h;
+    bump($('#rName'));
+  }
+  $('#quiz').addEventListener('change', pick);
+
 
   /* Entradas al hacer scroll */
   const els = $$('.rv');
